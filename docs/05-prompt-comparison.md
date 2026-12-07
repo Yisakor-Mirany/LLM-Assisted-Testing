@@ -1,0 +1,12 @@
+# Step 5: Prompt Comparison
+
+This compares the [general prompt response](02-general-prompt.md) with the [contextual prompt response](03-contextual-prompt.md). Both responses came from ChatGPT.
+
+| Question | Answer |
+| -------- | ------ |
+| **1. Which prompt produced more useful test ideas?** | The contextual prompt. All 15 of its ideas matched the requirements (13 accepted, 2 revised, 0 rejected). Only 2 of the 34 general ideas were useful; 21 were unsupported. |
+| **2. How did adding requirements change the response?** | The response stopped adding features that are not supported by the stated requirements, such as payments, accounts, and taxes. It used exact boundary values (0, 1, 31, 32 nights; 0, 1, 12, 13 guests), specific dates, and exact totals with the calculation shown. It also tested requirements the general response missed completely, such as the checkout date not counting as a night and the 5-guest versus 6-guest price change. |
+| **3. What was one weakness in the general response?** | It assumed rules that are not supported by the stated requirements. For example, TC-12 expected "total price, taxes, and fees are calculated correctly." The stated requirements do not include taxes, and the test gives no dollar amount, so it cannot pass or fail clearly. |
+| **4. What was one weakness that remained in the contextual response?** | It included two availability tests (TC-014 and TC-015) from the same partition, so one of them added little coverage. It also did not raise any clarifying questions. The prompt only asked for questions if something was unclear, so this is a possible missed opportunity rather than a failure; for example, the requirements do not say which error should appear when a booking is both invalid and unavailable. |
+| **5. What was one test idea the LLM suggested that I had not considered?** | TC-013: making the checkout date unavailable and expecting the booking to still be accepted, because the checkout date is not a reserved night. None of the Step 1 ideas tested checkout date exclusion. |
+| **6. What was one test idea I created that the LLM missed?** | **Limitation:** The Step 1 ideas were generated with ChatGPT assistance, not created independently, so none of them can honestly be called "my" idea. Also, the contextual response covered all five Step 1 ideas: 32 nights (TC-004), 13 guests (TC-008), 3 nights with 4 guests for $650 (TC-013), checkout before check-in (TC-011), and one unavailable night in the middle of a stay (TC-014). No Step 1 idea was missed. |
