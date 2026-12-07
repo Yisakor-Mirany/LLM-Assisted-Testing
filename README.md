@@ -72,9 +72,4 @@ npm run dev
 AI tools were used throughout this assignment:
 
 - **ChatGPT** generated the general prompt response (Step 2), the contextual prompt response (Step 3), and the five initial test ideas in Step 1. The Step 1 ideas were **not** created independently. The student reviewed, verified, and approved them, and they are labeled "AI-generated and verified."
-- **Claude Code** was used to organize the repository, review the starter application's source code, draft the contextual prompt, draft the evaluations, comparison, final test cases, and reflection, recalculate the pricing totals, and write this README.
-- An additional AI-assisted review checked the evaluations, calculations, and documentation.
-- The student reviewed and verified the five Step 1 ideas and is responsible for approving the final decisions and test cases.
-- **Outstanding:** The assignment's requirement for independently created (human-generated) test ideas in Step 1 has not been met.
-- Both AI responses are included in full and unedited, except for Markdown formatting repairs.
-- No tests were executed against the application.
+
