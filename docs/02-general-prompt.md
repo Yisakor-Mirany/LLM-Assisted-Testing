@@ -85,7 +85,7 @@ The response is reproduced below without changes to its content. Only the table 
 
 ## Evaluation of the Response
 
-Each idea is compared with the ten official North Vacation Booking requirements listed in [`Readmd.md`](../Readmd.md). None of these tests were executed.
+Each idea is compared with the ten official North Vacation Booking requirements listed in [assignment instructions](assignment-instructions.md). None of these tests were executed.
 
 - **Useful:** matches a requirement and is specific enough to perform.
 - **Vague:** relates to a requirement but has no specific input or no measurable expected result.

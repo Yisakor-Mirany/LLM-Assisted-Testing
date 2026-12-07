@@ -4,7 +4,7 @@
 
 This project uses a large language model (LLM) to help design tests for **North Vacation Booking**, a vacation rental booking application. It compares a general prompt with a detailed contextual prompt, evaluates the AI-generated test ideas against the official requirements, and produces a final set of reviewed test cases.
 
-The original assignment instructions are in [`Readmd.md`](Readmd.md). The starter application is in [`airbnb-clone-ts/`](airbnb-clone-ts/) and has not been modified.
+The original assignment instructions are in [Assignment Instructions](docs/assignment-instructions.md). The starter application is in [`airbnb-clone-ts/`](airbnb-clone-ts/) and has not been modified.
 
 ## Assignment Objectives
 
